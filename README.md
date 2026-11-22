@@ -10,7 +10,6 @@
 
 </div>
 
----
 
 ## 📌 Sobre o Projeto
 
@@ -262,7 +261,6 @@ Com aplicação de conceitos relacionados a:
 
 ### 🏫 IFSP — Instituto Federal de São Paulo
 
----
 
 <div align="center">
 
@@ -270,7 +268,6 @@ Com aplicação de conceitos relacionados a:
 
 ### Sistema de Gerenciamento da Cantina Escolar
 
----
 
 **📚 Projeto acadêmico • IFSP • 2026**
 
