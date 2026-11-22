@@ -219,19 +219,6 @@ A estrutura funcional prevista para o sistema:
 ---
 
 
-
-# 📌 Status do Projeto
-
-<div align="center">
-
-### 🚧 EM DESENVOLVIMENTO
-
-O projeto está em desenvolvimento acadêmico e poderá sofrer alterações durante as etapas de análise, desenvolvimento e validação.
-
-</div>
-
----
-
 # 🎓 Contexto Acadêmico
 
 Projeto desenvolvido no:
@@ -258,17 +245,3 @@ Com aplicação de conceitos relacionados a:
 | 👩‍💻 **Maria Passareli** | Gerente de Desenvolvimento |
 | 👨‍💻 **Mateus Ciffoni** | Desenvolvedor |
 | 👨‍💻 **Vinícius Do Vale** | Desenvolvedor |
-
-### 🏫 IFSP — Instituto Federal de São Paulo
-
-
-<div align="center">
-
-## 🍔 Fila.exe
-
-### Sistema de Gerenciamento da Cantina Escolar
-
-
-**📚 Projeto acadêmico • IFSP • 2026**
-
-</div>
