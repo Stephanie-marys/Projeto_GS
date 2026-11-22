@@ -8,13 +8,6 @@
   <strong>📚 Projeto Acadêmico • IFSP • Engenharia de Software</strong>
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/status-em%20desenvolvimento-yellow" alt="Status">
-  <img src="https://img.shields.io/badge/IFSP-Instituto%20Federal%20de%20São%20Paulo-blue" alt="IFSP">
-  <img src="https://img.shields.io/badge/documentação-Markdown-purple" alt="Documentação">
-  <img src="https://img.shields.io/badge/versionamento-Git%20%2F%20GitHub-black" alt="Git">
-</p>
-
 </div>
 
 ---
